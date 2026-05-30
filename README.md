@@ -89,8 +89,8 @@ const shalini = {
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://shalini-032005.vercel.app/api?username=Shalini-032005&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" alt="Shalini's GitHub Stats" width="48%"/>
-  <img src="https://shalini-032005.vercel.app/api/top-langs/?username=Shalini-032005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10" alt="Top Languages" width="40%"/>
+  <img src="https://github-readme-stats-xi-silk-41vwcblpml.vercel.app/api?username=Shalini-032005&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" alt="Shalini's GitHub Stats" width="48%"/>
+  <img src="https://github-readme-stats-xi-silk-41vwcblpml.vercel.app/api/top-langs/?username=Shalini-032005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10" alt="Top Languages" width="40%"/>
 </div>
 
 ---
