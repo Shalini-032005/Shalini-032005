@@ -89,12 +89,8 @@ const shalini = {
 ## 📊 GitHub Stats
 
 <div align="center">
-  <a href="https://github.com/Shalini-032005">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=Shalini-032005&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
-  </a>
-  <a href="https://github.com/Shalini-032005">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shalini-032005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
-  </a>
+  <img src="https://shalini-032005.vercel.app/api?username=Shalini-032005&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" alt="Shalini's GitHub Stats" width="48%"/>
+  <img src="https://shalini-032005.vercel.app/api/top-langs/?username=Shalini-032005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10" alt="Top Languages" width="40%"/>
 </div>
 
 ---
@@ -118,7 +114,7 @@ const shalini = {
 ## 🏆 Trophy Wall
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Shalini-032005&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=Shalini-032005&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=10" alt="GitHub Trophies"/>
 </div>
 
 ---
