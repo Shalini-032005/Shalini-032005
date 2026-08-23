@@ -13,7 +13,7 @@ const shalini = {
   name: "Shalini D",
   location: "Chennai, Tamil Nadu, India",
   degree: "B.E. Computer Science & Engineering (2023–2027)",
-  cgpa: 8.59,
+  cgpa: 8.65,
 
   stack: [
     "React.js", "Node.js", "Spring Boot",
